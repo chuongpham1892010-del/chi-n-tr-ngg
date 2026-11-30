@@ -1,9 +1,13 @@
 # DroneFlames PC Port
 
+**[Скачать актуальную версию DroneFlames на ПК](https://droneflames.fun/)**
+
+На сайте доступны лаунчер и установщик игры для Windows. На GitHub остались прежние сборки и исходники этой версии порта.
+
 Неофициальный порт DroneFlames для Windows, macOS и Android на Godot 4.7.2. В репозитории также есть скрипты запуска и установки для Linux.
 
-- [Стабильные сборки](https://github.com/makkaX2/DroneFlames-PC-Port/releases/latest)
-- [Все релизы и тестовые сборки](https://github.com/makkaX2/DroneFlames-PC-Port/releases)
+- [Последняя сборка из архива GitHub](https://github.com/makkaX2/DroneFlames-PC-Port/releases/latest)
+- [Архив релизов и тестовых сборок](https://github.com/makkaX2/DroneFlames-PC-Port/releases)
 - [Сообщество порта](https://t.me/droneflamesmod)
 
 ## Запуск
